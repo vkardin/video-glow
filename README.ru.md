@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/project-banner.svg" alt="Video Glow by vkardin" width="100%"></p>
+<p align="center"><img src=".github/assets/banner-ru.png" alt="Video Glow: Мягкий свет вокруг видео в цвет кадра" width="100%"></p>
 
 <h1 align="center">Video Glow</h1>
 
