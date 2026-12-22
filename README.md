@@ -36,6 +36,26 @@ Video Glow turns your screen into a small home cinema: a soft light in the colou
 |---|---|---|
 | ![LED strip](docs/img/led-en.webp) | ![Room colour](docs/img/room-en.webp) | ![Settings](docs/img/settings-en.webp) |
 
+## Questions
+
+**Is it like Ambilight on a TV?**<br>
+Yes, the same idea without any hardware: the light around the video follows the colours at the edges of the picture. If you do have Philips Hue, WLED or Home Assistant lights, they can follow the video too.
+
+**YouTube already has Ambient mode. Why this?**<br>
+Ambient mode works only on YouTube. Video Glow also works on Twitch and other sites with HTML5 video, in fullscreen too, and you choose the shape, size, brightness and style of the light.
+
+**The player is small and the glow looks weak. What can I do?**<br>
+Turn on “Room colour”. It tints the whole page around the video, so the size of the player matters much less.
+
+**Does it work on Netflix?**<br>
+No. Netflix, Disney+ and similar services protect their video (DRM), and the browser does not let extensions read the picture.
+
+**Will it slow my computer down?**<br>
+There is a Lite mode for slower computers. When the video is paused or off screen, the extension uses no CPU.
+
+**Can I use it on a phone?**<br>
+Yes, in Firefox for Android. Chrome on phones does not support extensions.
+
 ## Repository
 
 | Folder | What is inside |
