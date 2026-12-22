@@ -33,9 +33,7 @@ jobs:
         run: |
           V=$(python3 -c 'import json; print(json.load(open("extension/manifest.json"))["version"])')
           test -z "$INPUT_VERSION" || test "${INPUT_VERSION#v}" = "$V"
-          # Keep the original 2.0.0 tag and its archives intact. The store build
-          # contains the current fixes while retaining the extension version.
-          TAG="v$V-store"
+          TAG="v$V"
           echo "version=$V" >> "$GITHUB_OUTPUT"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           if gh release view "$TAG" >/dev/null 2>&1; then
@@ -64,5 +62,5 @@ jobs:
           TAG: ${{ steps.plan.outputs.tag }}
           VERSION: ${{ steps.plan.outputs.version }}
         run: |
-          printf '%s\n' "Current store build of Video Glow $VERSION, including video-return performance fixes and shared interface controls. The manifest version remains $VERSION. The original release tag and files are preserved." > release-notes.txt
-          gh release create "$TAG" dist/*.zip --target "$GITHUB_SHA" --title "Video Glow $VERSION — store build" --notes-file release-notes.txt --latest
+          test -s docs/notes/"$VERSION".md && cp docs/notes/"$VERSION".md release-notes.txt || echo "Video Glow $VERSION" > release-notes.txt
+          gh release create "$TAG" dist/*.zip --target "$GITHUB_SHA" --title "Video Glow $VERSION" --notes-file release-notes.txt --latest

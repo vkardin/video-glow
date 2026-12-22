@@ -17,4 +17,4 @@ jobs:
           node-version: 22
       - run: node --test ui-kit/controls.test.cjs store/tests/handoff_test.cjs
       - run: python3 ui-kit/sync.py --check
-      - run: python3 tools/build.py extension 2.0.0 dist
+      - run: python3 tools/build.py extension "$(python3 -c 'import json; print(json.load(open("extension/manifest.json"))["version"])')" dist
