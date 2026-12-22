@@ -23,13 +23,13 @@ def stylesheet(app,fonts):
  return ('/* vkardin UI '+tokens['version']+', '+app+'. Source: video-glow/ui-kit. */\n:root:not([data-theme]),:root[data-theme=cinema]{'+palette(c['ground'],c['ink'],c['signal'],c['on-signal'])+'color-scheme:dark}\n@media(prefers-color-scheme:light){:root:not([data-theme]){'+light+'color-scheme:light}}\n'
   +(source/'components.css').read_text().replace('FONTS/',fonts))
 js=(source/'controls.js').read_text()
-targets={'video-glow':'extension','leveler':'extension/shared','video-drift':'extension/shared','snapt':'extension/src','uni-homebot':'homebot/web/static'}
+targets={'video-glow':'extension','leveler':'extension/shared','video-drift':'extension/shared','snapt':'extension/src'}
 errors=[]
 for repo,directory in targets.items():
  root=args.workspace/repo
  if not root.is_dir():continue
  dest=root/directory
- for name,data in [('family-ui.css',stylesheet(repo,'/static/ui-fonts/' if repo=='uni-homebot' else 'ui-fonts/')),('family-ui.js',js)]:
+ for name,data in [('family-ui.css',stylesheet(repo,'ui-fonts/')),('family-ui.js',js)]:
   path=dest/name
   if args.check:
    if not path.exists() or path.read_text()!=data:errors.append(str(path))
@@ -40,14 +40,12 @@ for repo,directory in targets.items():
    if not path.exists() or path.read_bytes()!=font.read_bytes():errors.append(str(path))
   else:path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(font.read_bytes())
  if args.check:continue
- htmlroot=root/('extension' if repo in ['video-glow','leveler','video-drift'] else 'extension/src' if repo=='snapt' else 'homebot/web/static')
+ htmlroot=root/('extension' if repo in ['video-glow','leveler','video-drift'] else 'extension/src')
  for path in htmlroot.rglob('*.html'):
   if path.name=='offscreen.html':continue
   text=path.read_text()
-  if repo=='uni-homebot':text=text.replace('src="family-ui.js"','src="/static/family-ui.js"').replace('href="family-ui.css"','href="/static/family-ui.css"')
   text=re.sub(r'<html(?![^>]*data-family-app)',f'<html data-family-app="{repo}"',text,count=1)
   rel=Path(os.path.relpath(dest,path.parent)).as_posix();rel='' if rel=='.' else rel+'/'
-  if repo=='uni-homebot':rel='/static/'
   if 'family-ui.css' not in text:text=text.replace('</head>',f'<link rel="stylesheet" href="{rel}family-ui.css">\n</head>',1)
   if 'family-ui.js' not in text:
    script=f'<script src="{rel}family-ui.js"></script>\n'
