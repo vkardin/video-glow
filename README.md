@@ -1,16 +1,15 @@
+<!-- header:start -->
 <p align="center"><img src=".github/assets/banner-en.png" alt="Video Glow: Soft light around the video, in the colours of the picture" width="100%"></p>
 
-<h1 align="center">Video Glow</h1>
-
-<p align="center"><b>Ambient light for any video in your browser</b><br>
-English · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a></p>
-
 <p align="center">
-<a href="https://chromewebstore.google.com/detail/bjgbalkabocifimhnhbcnomeknpbhkea"><img alt="Chrome Web Store" src="https://img.shields.io/chrome-web-store/v/bjgbalkabocifimhnhbcnomeknpbhkea?label=Chrome&logo=googlechrome&logoColor=white"></a>
-<a href="https://addons.mozilla.org/firefox/addon/video-glow/"><img alt="Firefox Add-ons" src="https://img.shields.io/amo/v/video-glow?label=Firefox&logo=firefoxbrowser&logoColor=white"></a>
-<a href="https://vkardin.github.io/video-glow/"><img alt="Website" src="https://img.shields.io/badge/site-vkardin.github.io%2Fvideo--glow-222"></a>
-<a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+<a href="https://chromewebstore.google.com/detail/bjgbalkabocifimhnhbcnomeknpbhkea"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-glow-chrome-en.svg" height="46" alt="Chrome"></a>
+<a href="https://addons.mozilla.org/firefox/addon/video-glow/"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-glow-firefox-en.svg" height="46" alt="Firefox"></a>
+<a href="https://vkardin.github.io/video-glow/"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-glow-site-en.svg" height="46" alt="Website"></a>
 </p>
+
+<p align="center">Chrome, Edge, Opera, Firefox · free · MIT<br>
+<b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a></p>
+<!-- header:end -->
 
 Video Glow turns your screen into a small home cinema: a soft light in the colours of the picture appears around any HTML5 video. It works on YouTube, Twitch and any other site, also in fullscreen. Free, no account needed.
 
@@ -37,15 +36,6 @@ Video Glow turns your screen into a small home cinema: a soft light in the colou
 |---|---|---|
 | ![LED strip](docs/img/led-en.webp) | ![Room colour](docs/img/room-en.webp) | ![Settings](docs/img/settings-en.webp) |
 
-## Privacy
-
-Video Glow collects no data and sends nothing anywhere: everything runs on your device. [Privacy policy](https://vkardin.github.io/video-glow/privacy.html).
-
-## Feedback and support
-
-- Ideas and bug reports: [feedback page](https://vkardin.github.io/video-glow/support.html) or [GitHub Issues](../../issues/new/choose)
-- Support the project with crypto: [https://vkardin.github.io/video-glow/#donate](https://vkardin.github.io/video-glow/#donate)
-
 ## Repository
 
 | Folder | What is inside |
@@ -55,25 +45,23 @@ Video Glow collects no data and sends nothing anywhere: everything runs on your 
 | [`store/`](store) | Store listing texts, graphics and test scripts |
 | [`tools/`](tools) | `build.py` packs the Chrome and Firefox zips |
 
+## Privacy
+
+Video Glow collects no data and sends nothing anywhere: everything runs on your device. [Privacy policy](https://vkardin.github.io/video-glow/privacy.html).
+
+## Feedback and support
+
+- Bugs and ideas: [GitHub Issues](https://github.com/vkardin/video-glow/issues) or [feedback page](https://vkardin.github.io/video-glow/support.html)
+- The program is free. If it helps you, you can support it on [Ko-fi](https://ko-fi.com/vkardin), [Donatello](https://donatello.to/vkardin) or [with crypto](https://vkardin.github.io/video-glow/#donate). A star here helps too.
 
 ## License
 
 [MIT](LICENSE) © vkardin
 
 <!-- project-family:start -->
+## More programs
 
-[**vkardin / tools — all projects ↗**](https://vkardin.github.io/)
-## More tools by vkardin
+<p><a href="https://vkardin.github.io/leveler/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-leveler-en.svg" alt="Leveler: You hear the dialogue, explosions don’t blast"></a><a href="https://vkardin.github.io/snapt/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-snapt-en.svg" alt="Snapt: A screenshot in one key, arrows right on top"></a><a href="https://vkardin.github.io/video-drift/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-video-drift-en.svg" alt="Video Drift: Video in a small window above everything else"></a><a href="https://vkardin.github.io/koly/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-koly-en.svg" alt="Коли Є: When the power goes off, and when it is back"></a><a href="https://github.com/vkardin/porih"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-porih-en.svg" alt="Поріг: A courier’s route right to the door, with the intercom code"></a><a href="https://vkardin.github.io/blackoutmode/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-blackoutmode-en.svg" alt="BlackoutMode: Your laptop lasts until the power is back"></a><a href="https://vkardin.github.io/tukk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-tukk-en.svg" alt="Tukk: Shake the phone, the flashlight is on"></a><a href="https://vkardin.github.io/klokko/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-klokko-en.svg" alt="Klokko: A calm clock while your phone charges"></a><a href="https://vkardin.github.io/uni-homebot/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-uni-homebot-en.svg" alt="UNI: Your home server answers in Telegram"></a></p>
 
-| Project | Description |
-| --- | --- |
-| **[Leveler](https://vkardin.github.io/leveler/)** | Even loudness, clearer dialogue, an equalizer and playback speed controls. [GitHub](https://github.com/vkardin/leveler) |
-| **[Snapt](https://vkardin.github.io/snapt/)** | Capture, annotate and export. A Windows, macOS and Linux app, plus a browser extension. [GitHub](https://github.com/vkardin/snapt) |
-| **[Video Drift](https://vkardin.github.io/video-drift/)** | Floating video with subtitles, saved playback positions and timestamped notes. [GitHub](https://github.com/vkardin/video-drift) |
-| **[Коли Є](https://vkardin.github.io/koly/)** | Power outage schedules for every region of Ukraine: status now, a countdown, today and tomorrow. Windows widget. [GitHub](https://github.com/vkardin/koly) |
-| **[BlackoutMode](https://vkardin.github.io/blackoutmode/)** | Keeps a laptop alive through power outages: cuts the draw, counts the time left on battery and power bank. Windows. [GitHub](https://github.com/vkardin/blackoutmode) |
-| **[Tukk](https://vkardin.github.io/tukk/)** | Phone gestures for everyday actions: shake for the flashlight, flip for silence. Android. [GitHub](https://github.com/vkardin/tukk) |
-| **[UNI](https://vkardin.github.io/uni-homebot/)** | Your home server in Telegram: apps, monitoring, notifications and a Mini App. [GitHub](https://github.com/vkardin/uni-homebot) |
-
-[github.com/vkardin](https://github.com/vkardin) · Independent tools · open source
+<p align="center"><a href="https://vkardin.github.io/">All programs</a> · <a href="https://github.com/vkardin">github.com/vkardin</a></p>
 <!-- project-family:end -->
