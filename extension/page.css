@@ -117,9 +117,9 @@ textarea {
 .sw i:first-child { left: 10px; right: 10px; top: 12px; height: 18px; border-radius: 5px; }
 .sw i:last-child { left: 10px; right: 40%; bottom: 13px; height: 3px; border-radius: 2px; }
 .sw i:last-child::after { content: ""; position: absolute; right: -6px; top: -4px; width: 11px; height: 11px; border-radius: 50%; }
-[data-pick="cinema"] .sw { background: #0a0a0b; border: 1px solid #222225; }
-[data-pick="cinema"] .sw i:first-child { background: #131315; }
-[data-pick="cinema"] .sw i:last-child, [data-pick="cinema"] .sw i:last-child::after { background: #f3f2ef; }
+[data-pick="cinema"] .sw { background: #1a0d2e; border: 1px solid #3d3050; }
+[data-pick="cinema"] .sw i:first-child { background: #322545; }
+[data-pick="cinema"] .sw i:last-child, [data-pick="cinema"] .sw i:last-child::after { background: #ff8fb8; }
 [data-pick="amber"] .sw { background: #151311; border: 1px solid #2c2823; }
 [data-pick="amber"] .sw i:first-child { background: #1c1a17; border: 1px solid #2c2823; }
 [data-pick="amber"] .sw i:last-child { background: #e3a557; }
