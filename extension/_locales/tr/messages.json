@@ -1080,7 +1080,7 @@
     "message": "Sağ kenar"
   },
   "p_auto": {
-    "message": "✦ Otomatik"
+    "message": "Otomatik"
   },
   "p_auto_hint": {
     "message": "Otomatik ayar: videonun türünü (film, anime, oyun, spor) tanır ve ışımayı kendisi ayarlar"

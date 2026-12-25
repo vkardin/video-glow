@@ -1080,7 +1080,7 @@
     "message": "Borda direita"
   },
   "p_auto": {
-    "message": "✦ Auto"
+    "message": "Auto"
   },
   "p_auto_hint": {
     "message": "Predefinição automática: reconhece o tipo de vídeo (filme, anime, jogos, esporte) e ajusta o brilho sozinha"

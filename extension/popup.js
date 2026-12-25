@@ -152,6 +152,7 @@
     top.append(lbl, out);
     const input = document.createElement('input');
     input.type = 'range';
+    input.setAttribute('aria-label', lbl.textContent);
     input.min = def.min; input.max = def.max; input.step = def.step;
     wrap.append(top, input);
     if (def.hint) {

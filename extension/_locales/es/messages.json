@@ -1080,7 +1080,7 @@
     "message": "Borde derecho"
   },
   "p_auto": {
-    "message": "✦ Auto"
+    "message": "Auto"
   },
   "p_auto_hint": {
     "message": "Ajuste automático: reconoce el tipo de vídeo (cine, anime, juegos, deporte) y adapta el resplandor por sí solo"
